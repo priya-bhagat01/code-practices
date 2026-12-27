@@ -3,10 +3,10 @@
 #include<stdio.h>
 int main()
 {
-    int C, F;
+    float C, F;
     printf("Enter temperature in Celcius: ");
-    scanf("%d", &C);
+    scanf("%f", &C);
     F = 32 + (C*1.8);
-    printf("The temperature %d C is %d F", C, F);
+    printf("The temperature %f C is %f F", C, F);
     return 0;
 }
